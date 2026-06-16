@@ -1,0 +1,7 @@
+# genome.config.yaml — facial-recognition-attendance child override (genome v0.1.0)
+#
+# Shallow-merges OVER the genome's genome.config.default.yaml (child wins).
+# Never edit genome code to change behavior — tune it here (②기둥).
+
+translation:
+  enabled: false

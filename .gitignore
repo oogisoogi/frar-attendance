@@ -1,0 +1,28 @@
+# --- 로컬 전용 운영 데이터 (절대 커밋 금지 — 개인정보) ---
+# 얼굴 임베딩·church.db·예배 영상·등록 사진·암호화 키는 설치된 기기에서만 관리합니다.
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.key
+.env
+.env.*
+**/models/*.onnx
+**/videos/
+**/photos/
+**/photos_intake/
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Streamlit 비밀 ---
+.streamlit/secrets.toml
+
+# --- OS ---
+.DS_Store
+Thumbs.db

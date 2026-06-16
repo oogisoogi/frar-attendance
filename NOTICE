@@ -1,0 +1,43 @@
+frar — 예배 영상 얼굴인식 자동 출석 (Worship video face-recognition attendance)
+Copyright (c) 2026 최윤식 (Yunsik Choi)
+
+This product is licensed under the MIT License (see the LICENSE file).
+
+================================================================================
+Attribution
+================================================================================
+
+This project's agentic-workflow scaffolding (the ".claude/genome/" directory,
+and the CLAUDE.md / AGENTS.md / soul.md genome-overlay files) is derived from:
+
+    AgenticWorkflow
+    Copyright (c) 최윤식 (Yunsik Choi)
+
+Based on AgenticWorkflow (c) 최윤식, redistributed under MIT with the author's
+permission.
+
+================================================================================
+Third-party components
+================================================================================
+
+frar depends on the following open-source libraries at runtime. Each is
+distributed under its own license; frar bundles none of them in this source
+distribution (they are installed via `pip install -r requirements.txt`).
+
+  - OpenCV (opencv-python)   Apache License 2.0
+  - NumPy                     BSD 3-Clause
+  - pandas                    BSD 3-Clause
+  - openpyxl                  MIT
+  - Streamlit                 Apache License 2.0
+  - cryptography              Apache License 2.0 / BSD
+
+Face-recognition models (downloaded on first run from the OpenCV Zoo, not
+included in this repository):
+
+  - YuNet  (face detection)   — OpenCV Zoo, MIT-style terms
+  - SFace  (face recognition) — OpenCV Zoo, MIT-style terms
+
+    https://github.com/opencv/opencv_zoo
+
+Note: opencv-python wheels bundle FFmpeg (LGPL v2.1) via dynamic linking only.
+No LGPL component is statically linked or newly adopted by frar's own code.

@@ -1,0 +1,7 @@
+# 교회 출석 자동 확인 시스템 — 의존성 (전부 자유 라이선스)
+opencv-python>=4.10      # Apache 2.0 — YuNet 검출 + SFace 인식 내장
+numpy>=1.24              # BSD
+pandas>=2.0              # BSD — 교적 시스템 엑셀 명단 처리
+openpyxl>=3.1            # MIT — 출석부 Excel 출력
+streamlit>=1.30          # Apache 2.0 — UI
+cryptography>=42.0       # Apache/BSD — 임베딩 암호화

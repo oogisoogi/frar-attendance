@@ -1,0 +1,63 @@
+<meta http-equiv=Content-Type content='text/html; charset=utf-8'><style>td { mso-number-format:\@; }</style>
+<!-- 합성·익명 교적 시스템 HTML 픽스처(실 PII 0) — 파서 함정 6종 커버:
+     내부공백 이름·복합직분·빈괄호직분·'성도'·목회자(교구 fallback)·빈 선교회
+     + 교적 id(onclick=img DisplayImage id 동일)·사진 URL(테스트 호스트·실 다운로드 0) -->
+<table width="100%" border="0" id="mainResult" cellspacing="1" class="defaultTable">
+<tr class="defaultTitleTR"><td>번호</td><th>교인정보</th></tr>
+
+<tr class="defaultDataTR1"><td><span id="lblNumber">6</span></td><td>
+<table class="tablelineno">
+<tr><td><img id="imgP" src="https://example.invalid/Handler/DisplayImage.ashx?id=101" alt="가나다" /></td></tr>
+<tr><td class="tdtitle4" style="width:90px;">이름 (직분)</td>
+<td class="tddataListPic checkBoxCancel"><span class="nameCvname"><span style="cursor:pointer;" class="checkBoxCancel" onclick="RigthPerosonModify('101');">가나다</span> <a class="checkBoxCancel" onclick="OpenPerosonModifyNew('101');"></a></span>&nbsp;(안수집사)&nbsp;남</td>
+<td class="tdtitle4">배우자</td><td class="tddataList">배우합</td></tr>
+<tr><td class="tdtitle4">목장</td><td class="tddataList">장년 > 1교구(가람) > 1-01</td>
+<td class="tdtitle4">선교회</td><td class="tddataList">1남선교회</td></tr>
+</table></td></tr>
+
+<tr class="defaultDataTR1"><td><span id="lblNumber">5</span></td><td>
+<table class="tablelineno">
+<tr><td><img id="imgP" src="https://example.invalid/Handler/DisplayImage.ashx?id=102" alt="라마바" /></td></tr>
+<tr><td class="tdtitle4">이름 (직분)</td>
+<td class="tddataListPic checkBoxCancel"><span class="nameCvname"><span class="checkBoxCancel" onclick="RigthPerosonModify('102');">라마바</span> <a onclick="OpenPerosonModifyNew('102');"></a></span>&nbsp;(권사 시무권사)&nbsp;여</td></tr>
+<tr><td class="tdtitle4">목장</td><td class="tddataList">장년 > 1교구(가람) > 1-02</td>
+<td class="tdtitle4">선교회</td><td class="tddataList"></td></tr>
+</table></td></tr>
+
+<tr class="defaultDataTR1"><td><span id="lblNumber">4</span></td><td>
+<table class="tablelineno">
+<tr><td><img id="imgP" src="https://example.invalid/Handler/DisplayImage.ashx?id=103" alt="사 아" /></td></tr>
+<tr><td class="tdtitle4">이름 (직분)</td>
+<td class="tddataListPic checkBoxCancel"><span class="nameCvname"><span class="checkBoxCancel" onclick="RigthPerosonModify('103');">사 아</span> <a onclick="OpenPerosonModifyNew('103');"></a></span>&nbsp;(집사)&nbsp;남</td></tr>
+<tr><td class="tdtitle4">목장</td><td class="tddataList">장년 > 2교구(나래) > 2-01</td>
+<td class="tdtitle4">선교회</td><td class="tddataList">2남선교회</td></tr>
+</table></td></tr>
+
+<tr class="defaultDataTR1"><td><span id="lblNumber">3</span></td><td>
+<table class="tablelineno">
+<tr><td><img id="imgP" src="https://example.invalid/Handler/DisplayImage.ashx?id=104" alt="자차카" /></td></tr>
+<tr><td class="tdtitle4">이름 (직분)</td>
+<td class="tddataListPic checkBoxCancel"><span class="nameCvname"><span class="checkBoxCancel" onclick="RigthPerosonModify('104');">자차카</span> <a onclick="OpenPerosonModifyNew('104');"></a></span>&nbsp;()&nbsp;여</td></tr>
+<tr><td class="tdtitle4">목장</td><td class="tddataList">장년 > 2교구(나래) > 2-01</td>
+<td class="tdtitle4">선교회</td><td class="tddataList">3여전도회</td></tr>
+</table></td></tr>
+
+<tr class="defaultDataTR1"><td><span id="lblNumber">2</span></td><td>
+<table class="tablelineno">
+<tr><td><img id="imgP" src="https://example.invalid/Handler/DisplayImage.ashx?id=105" alt="타파하" /></td></tr>
+<tr><td class="tdtitle4">이름 (직분)</td>
+<td class="tddataListPic checkBoxCancel"><span class="nameCvname"><span class="checkBoxCancel" onclick="RigthPerosonModify('105');">타파하</span> <a onclick="OpenPerosonModifyNew('105');"></a></span>&nbsp;(성도)&nbsp;남</td></tr>
+<tr><td class="tdtitle4">목장</td><td class="tddataList">장년 > 2교구(나래) > 2-02</td>
+<td class="tdtitle4">선교회</td><td class="tddataList"></td></tr>
+</table></td></tr>
+
+<tr class="defaultDataTR1"><td><span id="lblNumber">1</span></td><td>
+<table class="tablelineno">
+<tr><td><img id="imgP" src="https://example.invalid/Handler/DisplayImage.ashx?id=106" alt="목양자" /></td></tr>
+<tr><td class="tdtitle4">이름 (직분)</td>
+<td class="tddataListPic checkBoxCancel"><span class="nameCvname"><span class="checkBoxCancel" onclick="RigthPerosonModify('106');">목양자</span> <a onclick="OpenPerosonModifyNew('106');"></a></span>&nbsp;(목사 부목사)&nbsp;남</td></tr>
+<tr><td class="tdtitle4">목장</td><td class="tddataList">장년 > 목회자</td>
+<td class="tdtitle4">선교회</td><td class="tddataList"></td></tr>
+</table></td></tr>
+
+</table>

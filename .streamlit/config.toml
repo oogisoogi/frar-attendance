@@ -1,0 +1,17 @@
+# frar Streamlit 설정 — 로컬 전용 강제(절대원칙 1).
+#
+# 이 파일은 N-6(LAN 노출 차단)과 PB-7(텔레메트리 차단)을 설정 차원에서 강제한다.
+# run.py 도 동일 값을 명령행 인자로 한 번 더 강제하므로(이중 방어), 사용자가
+# `streamlit run run.py` 를 직접 실행해도 localhost·텔레메트리 off 가 유지된다.
+#
+#   - server.address = "127.0.0.1" : localhost 에만 바인딩(0.0.0.0=LAN 노출 금지, N-6).
+#   - server.headless = true       : 서버 환경에서 이메일 입력 프롬프트·자동 브라우저
+#                                     열기 억제(헤드리스 스모크·자동 기동 안전).
+#   - browser.gatherUsageStats = false : Streamlit 사용통계 외부 전송 차단(PB-7).
+
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
